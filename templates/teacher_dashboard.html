@@ -1,6 +1,8 @@
 {% extends 'base.html' %}
 {% block title %}Dashboard giáo viên · Vanbeijing{% endblock %}
 {% block content %}
+<div class="table-card"><div class="table-head"><h2>📚 Msutong Quyển 4 – Đồng bộ học viên</h2><a class="primary" href="/teacher/q4">Xem điểm, tiến độ và trò chơi Quyển 4 →</a></div><p>Học viên nhập nick tại website Netlify; khi đồng bộ thành công, giáo viên sẽ thấy kết quả tại đây. <a href="/teacher/q4.csv">Xuất CSV</a></p></div>
+
 <section class="hero small"><div><div class="eyebrow">GIÁO VIÊN</div><h1>Tổng quan lớp học</h1><p>Theo dõi tiến độ, thời gian hoạt động và bài đã nộp của từng học viên.</p></div><a class="primary" href="/teacher/students">+ Quản lý học viên</a></section>
 <div class="table-card"><div class="table-head"><h2>Tiến độ theo học viên</h2><span>{{ rows|length }} học viên · {{ assignments|length }} bài</span></div>
 <div class="table-scroll"><table><thead><tr><th>Học viên</th><th>Hoàn thành</th><th>Thời gian</th>{% for a in assignments %}<th title="{{ a.title }}">{{ loop.index }}</th>{% endfor %}</tr></thead><tbody>
