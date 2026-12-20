@@ -374,6 +374,10 @@ def health(): return {'ok':True,'assignments':len(ASSIGNMENTS)}
 from classroom import install
 install(app)
 
+# Centralized Msutong Volume 4 reports (shares existing teacher login + SQLite volume)
+from q4_sync import install_q4
+install_q4(app, db, require_user)
+
 if __name__ == '__main__':
     import uvicorn
     uvicorn.run('app:app', host='0.0.0.0', port=int(os.getenv('PORT','8000')), reload=False)
